@@ -1,0 +1,24 @@
+{
+  "name": "BCL 2027",
+  "short_name": "BCL 2027",
+  "description": "BITSoM Champions League 2027 — Live Matchday & Fantasy App",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "theme_color": "#252A60",
+  "background_color": "#141418",
+  "icons": [
+    {
+      "src": "./bcl-logo-white-bg.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./bcl-logo-white-bg.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
